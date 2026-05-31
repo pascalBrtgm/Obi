@@ -1,0 +1,15 @@
+name: OBI Checker
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check OBI
+        run: |
+          echo "Hier kommt später das eigentliche Prüfscript hinein"
